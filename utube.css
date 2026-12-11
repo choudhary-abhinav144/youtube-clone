@@ -222,17 +222,13 @@
     font-size: 8px;
     text-align: center;
 }
-@media (min-width: 600px) and (max-width: 750px){
-    .vid-grid{
-        grid-template-columns: 1fr 1fr;
-    }
-}
+
 @media (min-width: 1000px){
     .vid-grid{
         grid-template-columns: 1fr 1fr 1fr 1fr;
     }
 }
-@media (min-width: 250px) and (max-width:599px){
+@media (min-width: 250px) and (max-width:750px){
     .vid-grid{
         grid-template-columns: 1fr;
     }
